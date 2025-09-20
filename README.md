@@ -26,16 +26,16 @@ This implementation is a simple yet powerful way to understand FIR filter design
 
 ## Project Figures  
 
-![Top Level FIR Filter](./top.JPG)  
+![Top Level FIR Filter](./images/top.JPG)  
 *Fig 1: Top-level schematic of the Parameterized FIR Filter.*  
 
-![Ripple Carry Adder](./ripple.JPG)  
+![Ripple Carry Adder](./images/ripple.JPG)  
 *Fig 2: Ripple Carry Adder structure used in the FIR filter.*  
 
-![Braun Multiplier](./braun_mul.JPG)  
+![Braun Multiplier](./images/braun_mul.JPG)  
 *Fig 3: Braun Multiplier used for multiplication in the FIR filter.*  
 
-![Simulation](./simulation.JPG)  
+![Simulation](./images/simulation.JPG)  
 *Fig 3: Final Simulation the FIR filter.*  
 ---
 
